@@ -1,0 +1,21 @@
+<configuration >
+    <appender name="myConsoleAppender" class="ch.qos.logback.core.ConsoleAppender">
+
+    </appender>
+
+    <appender name="myFileAppender" class="ch.qos.logback.core.FileAppender">
+        <encoder>
+            <pattern>
+<!--                code snippet of log added here, for log line -->
+            </pattern>
+        </encoder>
+        <file>
+            journalApp.log
+        </file>
+    </appender>
+    <root level="INFO">
+        <appender-ref ref="myConsoleAppender"/>
+        <appender-ref ref="myFileAppender"/>
+    </root>
+
+</configuration>
